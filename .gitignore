@@ -5,3 +5,7 @@ __pycache__/
 .pytest_cache/
 *.pyc
 outputs/
+
+.venv-1/
+
+.vscode/
